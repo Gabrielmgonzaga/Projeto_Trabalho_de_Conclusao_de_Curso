@@ -1,0 +1,53 @@
+code_muni,name_muni,Estado,Regiao,code_micro,name_micro,GrauCobertura
+1100452,Buritis,Rondônia,Norte,11001,Porto Velho,0.951
+1100700,Campo Novo De Rondônia,Rondônia,Norte,11001,Porto Velho,0.857
+1100809,Candeias Do Jamari,Rondônia,Norte,11001,Porto Velho,1
+1100940,Cujubim,Rondônia,Norte,11001,Porto Velho,0.991
+1101104,Itapuã Do Oeste,Rondônia,Norte,11001,Porto Velho,0.983
+1100338,Nova Mamoré,Rondônia,Norte,11001,Porto Velho,0.993
+1100205,Porto Velho,Rondônia,Norte,11001,Porto Velho,1
+1100080,Costa Marques,Rondônia,Norte,11002,Guajará-Mirim,0.8
+1100106,Guajará-Mirim,Rondônia,Norte,11002,Guajará-Mirim,1
+1101492,São Francisco Do Guaporé,Rondônia,Norte,11002,Guajará-Mirim,0.937
+1100403,Alto Paraíso,Rondônia,Norte,11003,Ariquemes,1
+1100023,Ariquemes,Rondônia,Norte,11003,Ariquemes,0.996
+1100601,Cacaulândia,Rondônia,Norte,11003,Ariquemes,0.333
+1100130,Machadinho D'oeste,Rondônia,Norte,11003,Ariquemes,1
+1101401,Monte Negro,Rondônia,Norte,11003,Ariquemes,0.937
+1100262,Rio Crespo,Rondônia,Norte,11003,Ariquemes,1
+1101757,Vale Do Anari,Rondônia,Norte,11003,Ariquemes,0.8
+1101005,Governador Jorge Teixeira,Rondônia,Norte,11004,Ji-Paraná,0.333
+1100114,Jaru,Rondônia,Norte,11004,Ji-Paraná,1
+1100122,Ji-Paraná,Rondônia,Norte,11004,Ji-Paraná,1
+1101302,Mirante Da Serra,Rondônia,Norte,11004,Ji-Paraná,1
+1101435,Nova União,Rondônia,Norte,11004,Ji-Paraná,0.5
+1100155,Ouro Preto Do Oeste,Rondônia,Norte,11004,Ji-Paraná,0.875
+1100254,Presidente Médici,Rondônia,Norte,11004,Ji-Paraná,1
+1101559,Teixeirópolis,Rondônia,Norte,11004,Ji-Paraná,1
+1101609,Theobroma,Rondônia,Norte,11004,Ji-Paraná,1
+1101708,Urupá,Rondônia,Norte,11004,Ji-Paraná,0.666
+1101807,Vale Do Paraíso,Rondônia,Norte,11004,Ji-Paraná,1
+1100346,Alvorada D'oeste,Rondônia,Norte,11005,Alvorada d'Oeste,0.666
+1100148,Nova Brasilândia D'oeste,Rondônia,Norte,11005,Alvorada d'Oeste,0.666
+1100320,São Miguel Do Guaporé,Rondônia,Norte,11005,Alvorada d'Oeste,1
+1101500,Seringueiras,Rondônia,Norte,11005,Alvorada d'Oeste,0.666
+1100015,Alta Floresta D'oeste,Rondônia,Norte,11006,Cacoal,1
+1100379,Alto Alegre Dos Parecis,Rondônia,Norte,11006,Cacoal,1
+1100049,Cacoal,Rondônia,Norte,11006,Cacoal,1
+1100908,Castanheiras,Rondônia,Norte,11006,Cacoal,1
+1100098,Espigão D'oeste,Rondônia,Norte,11006,Cacoal,1
+1101203,Ministro Andreazza,Rondônia,Norte,11006,Cacoal,0.5
+1100502,Novo Horizonte Do Oeste,Rondônia,Norte,11006,Cacoal,1
+1100288,Rolim De Moura,Rondônia,Norte,11006,Cacoal,1
+1100296,Santa Luzia D'oeste,Rondônia,Norte,11006,Cacoal,1
+1100924,Chupinguaia,Rondônia,Norte,11007,Vilhena,0.25
+1101450,Parecis,Rondônia,Norte,11007,Vilhena,0.666
+1100189,Pimenta Bueno,Rondônia,Norte,11007,Vilhena,0.842
+1101476,Primavera De Rondônia,Rondônia,Norte,11007,Vilhena,0.333
+1101484,São Felipe D'oeste,Rondônia,Norte,11007,Vilhena,0.25
+1100304,Vilhena,Rondônia,Norte,11007,Vilhena,1
+1100031,Cabixi,Rondônia,Norte,11008,Colorado do Oeste,0.5
+1100056,Cerejeiras,Rondônia,Norte,11008,Colorado do Oeste,1
+1100064,Colorado Do Oeste,Rondônia,Norte,11008,Colorado do Oeste,0.333
+1100072,Corumbiara,Rondônia,Norte,11008,Colorado do Oeste,1
+1101468,Pimenteiras Do Oeste,Rondônia,Norte,11008,Colorado do Oeste,1
